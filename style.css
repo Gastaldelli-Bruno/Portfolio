@@ -1,0 +1,575 @@
+/* ========================================
+   RESET
+======================================== */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+/* ========================================
+   CONFIGURAÇÕES GERAIS
+======================================== */
+
+html {
+
+    scroll-behavior: smooth;
+}
+
+body {
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: #0d1117;
+
+    color: #f5f5f5;
+
+    line-height: 1.6;
+
+    transition: 0.4s;
+}
+
+/* ========================================
+   CABEÇALHO
+======================================== */
+
+header {
+
+    background: rgba(22, 27, 34, 0.95);
+
+    backdrop-filter: blur(10px);
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+nav {
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 18px 20px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+nav h1 {
+
+    color: #58a6ff;
+
+    font-size: 28px;
+}
+
+/* ========================================
+   MENU
+======================================== */
+
+.menu {
+
+    display: flex;
+
+    gap: 25px;
+
+    list-style: none;
+}
+
+.menu a {
+
+    text-decoration: none;
+
+    color: white;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.menu a:hover {
+
+    color: #58a6ff;
+}
+
+/* ========================================
+   BOTÃO TEMA
+======================================== */
+
+#temaBtn {
+
+    background: #58a6ff;
+
+    border: none;
+
+    padding: 10px 14px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    font-size: 18px;
+
+    transition: 0.3s;
+}
+
+#temaBtn:hover {
+
+    transform: scale(1.1) rotate(10deg);
+}
+
+/* ========================================
+   HERO
+======================================== */
+
+.hero {
+
+    min-height: 90vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 60px;
+
+    padding: 40px 20px;
+
+    animation: fadeIn 1s ease;
+}
+
+.hero img {
+
+    width: 260px;
+
+    height: 260px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 5px solid #58a6ff;
+
+    box-shadow: 0 0 30px rgba(88,166,255,0.4);
+
+    transition: 0.4s;
+}
+
+.hero img:hover {
+
+    transform: scale(1.05);
+}
+
+.hero-texto h2 {
+
+    font-size: 48px;
+
+    color: #58a6ff;
+
+    margin-bottom: 15px;
+}
+
+.hero-texto p {
+
+    max-width: 500px;
+
+    font-size: 18px;
+}
+
+/* ========================================
+   SEÇÕES
+======================================== */
+
+section {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    padding: 80px 20px;
+}
+
+section h2 {
+
+    font-size: 38px;
+
+    color: #58a6ff;
+
+    margin-bottom: 30px;
+}
+
+/* ========================================
+   HOBBIES
+======================================== */
+
+.titulo-hobby {
+
+    margin-top: 35px;
+
+    margin-bottom: 20px;
+
+    color: #58a6ff;
+
+    font-size: 28px;
+}
+
+.hobbies {
+
+    display: flex;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+.hobby-card {
+
+    background: #161b22;
+
+    padding: 20px 30px;
+
+    border-radius: 16px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    font-size: 22px;
+
+    border: 1px solid rgba(255,255,255,0.05);
+
+    transition: 0.4s;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.hobby-card:hover {
+
+    transform: translateY(-8px);
+
+    border-color: #58a6ff;
+
+    box-shadow: 0 10px 25px rgba(88,166,255,0.25);
+}
+
+.hobby-card span {
+
+    font-size: 18px;
+
+    font-weight: bold;
+}
+
+/* ========================================
+   CARDS
+======================================== */
+
+.card,
+.projeto {
+
+    background: #161b22;
+
+    padding: 25px;
+
+    margin-top: 25px;
+
+    border-radius: 16px;
+
+    transition: 0.4s;
+
+    border: 1px solid rgba(255,255,255,0.05);
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card:hover,
+.projeto:hover {
+
+    transform: translateY(-8px);
+
+    border-color: #58a6ff;
+
+    box-shadow: 0 10px 25px rgba(88,166,255,0.2);
+}
+
+.card h3,
+.projeto h3 {
+
+    color: #58a6ff;
+
+    margin-bottom: 10px;
+}
+
+/* ========================================
+   FORMULÁRIO
+======================================== */
+
+form {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 18px;
+
+    margin-top: 25px;
+}
+
+input,
+textarea {
+
+    padding: 16px;
+
+    border-radius: 12px;
+
+    border: 1px solid transparent;
+
+    background: #161b22;
+
+    color: white;
+
+    font-size: 16px;
+
+    transition: 0.3s;
+}
+
+input::placeholder,
+textarea::placeholder {
+
+    color: #a5a5a5;
+}
+
+input:focus,
+textarea:focus {
+
+    border-color: #58a6ff;
+
+    outline: none;
+
+    box-shadow: 0 0 10px rgba(88,166,255,0.3);
+}
+
+textarea {
+
+    resize: none;
+
+    height: 140px;
+}
+
+/* Botão */
+
+form button {
+
+    background: #58a6ff;
+
+    color: white;
+
+    border: none;
+
+    padding: 15px;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+form button:hover {
+
+    background: #2f81f7;
+
+    transform: scale(1.02);
+}
+
+/* ========================================
+   LINKS
+======================================== */
+
+.links {
+
+    margin-top: 35px;
+}
+
+.links p {
+
+    margin-bottom: 12px;
+
+    font-size: 17px;
+}
+
+.links a {
+
+    color: #58a6ff;
+
+    text-decoration: none;
+}
+
+.links a:hover {
+
+    text-decoration: underline;
+}
+
+/* ========================================
+   RODAPÉ
+======================================== */
+
+footer {
+
+    text-align: center;
+
+    padding: 25px;
+
+    background: #161b22;
+
+    margin-top: 50px;
+}
+
+/* ========================================
+   TEMA CLARO
+======================================== */
+
+.light-mode {
+
+    background: #f3f5f7;
+
+    color: #222;
+}
+
+.light-mode header {
+
+    background: rgba(255,255,255,0.95);
+
+    border-bottom: 1px solid #ddd;
+}
+
+.light-mode .menu a {
+
+    color: #222;
+}
+
+.light-mode .card,
+.light-mode .projeto,
+.light-mode .hobby-card,
+.light-mode footer {
+
+    background: white;
+
+    color: #222;
+
+    border: 1px solid #ddd;
+}
+
+.light-mode input,
+.light-mode textarea {
+
+    background: white;
+
+    color: #222;
+
+    border: 1px solid #ccc;
+}
+
+.light-mode input::placeholder,
+.light-mode textarea::placeholder {
+
+    color: #777;
+}
+
+/* ========================================
+   ANIMAÇÕES
+======================================== */
+
+@keyframes fadeIn {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(30px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media(max-width: 900px) {
+
+    .hero {
+
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+    .hero-texto h2 {
+
+        font-size: 38px;
+    }
+
+    .hero img {
+
+        width: 220px;
+
+        height: 220px;
+    }
+}
+
+@media(max-width: 768px) {
+
+    nav {
+
+        flex-direction: column;
+
+        gap: 20px;
+    }
+
+    .menu {
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+    .hobbies {
+
+        justify-content: center;
+    }
+
+    .hobby-card {
+
+        width: 100%;
+
+        justify-content: center;
+    }
+
+    section h2 {
+
+        font-size: 30px;
+    }
+}
